@@ -23,7 +23,7 @@
 
 ## :sassy_man:  About me
 
-- 🖥️ I am a Software Developer | UI/UX Designer | full stack Developer.
+- 🖥️ I am a Software Engineer | Web & Mobile Development | AI Solutions & Automation .
 - 🖥️  See my portfolio at [MyPortfolio](https://aminemohamed.netlify.app/).
 - ✉️  You can contact me at [gmail](http://mailto:code30a@gmail.com)
 <br>
