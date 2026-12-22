@@ -25,7 +25,7 @@
 
 - 🖥️ I am a Software Developer | UI/UX Designer | full stack Developer.
 - 🖥️  See my portfolio at [MyPortfolio](https://aminemohamed.netlify.app/).
-- ✉️  You can contact me at [mohamedam3006@gmail.com](http://mailto:mohamedam3006@gmail.com)
+- ✉️  You can contact me at [gmail](http://mailto:code30a@gmail.com)
 <br>
 
 ## 🔧 Technologies & Tools
