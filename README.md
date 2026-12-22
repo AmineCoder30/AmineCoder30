@@ -65,5 +65,5 @@
 	</table>
 </div>
 
-<p align="left"><img width="45%" align="left" src="https://github-readme-stats.vercel.app/api?username=AmineCoder30&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="AmineCoder30" /></p>
+<p align="left"><img width="45%" align="left" src="https://github-stats-extended.vercel.app/api?username=AmineCoder30&show_icons=true&include_all_commits=true&theme=radical" alt="AmineCoder30" /></p>
 <p align="right"><img width="45%" align="right" sy src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmineCoder30&layout=compact&theme=radical&hide_border=true" alt="AmineCoder30" /></p>
