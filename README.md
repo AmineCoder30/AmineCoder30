@@ -24,8 +24,8 @@
 ## :sassy_man:  About me
 
 - 🖥️ I am a Software Engineer | Web & Mobile Development | AI Solutions & Automation .
-- 🖥️  See my portfolio at [MyPortfolio](https://aminemohamed.netlify.app/).
-- ✉️  You can contact me at [gmail](http://mailto:code30a@gmail.com)
+- 🖥️  See my portfolio at [![Portfolio Updating](https://demolab.com!)](https://github.com).
+- ✉️  You can contact me at [gmail](http://mailto:code30a@gmail.com) 
 <br>
 
 ## 🔧 Technologies & Tools
