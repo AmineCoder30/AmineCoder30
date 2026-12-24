@@ -24,7 +24,7 @@
 ## :sassy_man:  About me
 
 - 🖥️ I am a Software Engineer | Web & Mobile Development | AI Solutions & Automation .
-- 🖥️  See my portfolio at [![Portfolio Updating...](https://demolab.com!)](https://github.com)
+- 🖥️  See my portfolio at [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=&width=435&lines=updating...)](https://git.io/typing-svg)
 - ✉️  You can contact me at [gmail](http://mailto:code30a@gmail.com) 
 <br>
 
